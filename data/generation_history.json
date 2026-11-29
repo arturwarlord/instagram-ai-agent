@@ -458,5 +458,15 @@
     "pose": "If the setting has a suitable wall, counter, or railing, she casually leans against it with relaxed shoulders.",
     "gaze": "Her gaze is slightly downward, as if noticing something nearby.",
     "generated_at": "2026-11-28T22:00:54.082468+00:00"
+  },
+  {
+    "scene_id": "city_walk",
+    "scene": "a calm European city street",
+    "action": "walking naturally with a takeaway coffee in one hand",
+    "outfit": "a dark oversized knit sweater, straight jeans and minimal silver jewelry",
+    "composition": "Place Alicia off-center in the left third of the frame, with the real location visible around her.",
+    "pose": "Her body is turned slightly sideways, with her weight resting naturally on one leg.",
+    "gaze": "She is focused on the activity she is doing rather than acknowledging the photographer.",
+    "generated_at": "2026-11-29T22:00:42.868179+00:00"
   }
 ]
