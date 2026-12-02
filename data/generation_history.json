@@ -478,5 +478,15 @@
     "pose": "She stands at a relaxed three-quarter angle, one shoulder slightly closer to the camera, without posing like a model.",
     "gaze": "Her face is shown in a natural side or three-quarter view, not a straight-on portrait.",
     "generated_at": "2026-12-01T05:30:18.412518+00:00"
+  },
+  {
+    "scene_id": "museum",
+    "scene": "a bright contemporary art museum",
+    "action": "standing in front of an artwork and looking at it naturally",
+    "outfit": "a simple neutral cardigan, straight jeans and minimal silver jewelry",
+    "composition": "Use a wider environmental composition showing more of the street or interior, with Alicia not filling the whole frame.",
+    "pose": "Her posture is relaxed and asymmetrical, with a slight shift of weight and hands resting naturally.",
+    "gaze": "She is looking off to the side, not directly into the lens.",
+    "generated_at": "2026-12-02T12:51:30.206794+00:00"
   }
 ]
