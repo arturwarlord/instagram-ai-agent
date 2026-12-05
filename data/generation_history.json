@@ -508,5 +508,15 @@
     "pose": "When appropriate for the scene, she sits or stands at an angle rather than squarely facing the camera.",
     "gaze": "She briefly glances toward the camera with a relaxed, unposed expression.",
     "generated_at": "2026-12-04T22:19:19.041169+00:00"
+  },
+  {
+    "scene_id": "riverside",
+    "scene": "a riverside promenade in a European city",
+    "action": "standing near the water with her hands in her sweater pockets",
+    "outfit": "a casual dark jacket over a plain top, relaxed jeans and minimal silver jewelry",
+    "composition": "Use a casual candid composition with slightly imperfect framing, as if a friend took the photo spontaneously.",
+    "pose": "Her body is turned slightly sideways, with her weight resting naturally on one leg.",
+    "gaze": "She is focused on the activity she is doing rather than acknowledging the photographer.",
+    "generated_at": "2026-12-05T22:08:47.714091+00:00"
   }
 ]
