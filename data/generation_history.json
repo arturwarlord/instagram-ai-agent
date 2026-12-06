@@ -518,5 +518,15 @@
     "pose": "Her body is turned slightly sideways, with her weight resting naturally on one leg.",
     "gaze": "She is focused on the activity she is doing rather than acknowledging the photographer.",
     "generated_at": "2026-12-05T22:08:47.714091+00:00"
+  },
+  {
+    "scene_id": "seaside",
+    "scene": "a quiet European seaside promenade",
+    "action": "walking near the water with her hair moving naturally in the breeze",
+    "outfit": "a simple neutral cardigan, straight jeans and minimal silver jewelry",
+    "composition": "Place Alicia off-center in the left third of the frame, with the real location visible around her.",
+    "pose": "If the setting has a suitable wall, counter, or railing, she casually leans against it with relaxed shoulders.",
+    "gaze": "Her gaze is slightly downward, as if noticing something nearby.",
+    "generated_at": "2026-12-06T22:14:42.086411+00:00"
   }
 ]
