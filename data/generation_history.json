@@ -538,5 +538,15 @@
     "pose": "She stands at a relaxed three-quarter angle, one shoulder slightly closer to the camera, without posing like a model.",
     "gaze": "She is looking off to the side, not directly into the lens.",
     "generated_at": "2026-12-08T03:58:55.005833+00:00"
+  },
+  {
+    "scene_id": "tram_stop",
+    "scene": "a European tram stop",
+    "action": "waiting for a tram and casually checking her phone",
+    "outfit": "a dark oversized knit sweater, straight jeans and minimal silver jewelry",
+    "composition": "Use a wider environmental composition showing more of the street or interior, with Alicia not filling the whole frame.",
+    "pose": "Her posture is relaxed and asymmetrical, with a slight shift of weight and hands resting naturally.",
+    "gaze": "She is looking away from the camera toward something in the environment.",
+    "generated_at": "2026-12-09T01:09:16.597060+00:00"
   }
 ]
