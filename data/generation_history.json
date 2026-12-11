@@ -558,5 +558,15 @@
     "pose": "She is caught in a natural in-between moment, casually adjusting her sleeve or jacket.",
     "gaze": "Her face is shown in a natural side or three-quarter view, not a straight-on portrait.",
     "generated_at": "2026-12-10T05:27:43.516775+00:00"
+  },
+  {
+    "scene_id": "metro",
+    "scene": "a clean modern metro platform",
+    "action": "waiting for a train while holding her phone",
+    "outfit": "a simple neutral cardigan, straight jeans and minimal silver jewelry",
+    "composition": "Frame her from a little farther away, showing her natural posture and more of the surrounding environment.",
+    "pose": "When appropriate for the scene, she sits or stands at an angle rather than squarely facing the camera.",
+    "gaze": "She is focused on the activity she is doing rather than acknowledging the photographer.",
+    "generated_at": "2026-12-11T07:27:15.252937+00:00"
   }
 ]
