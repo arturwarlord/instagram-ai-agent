@@ -568,5 +568,15 @@
     "pose": "When appropriate for the scene, she sits or stands at an angle rather than squarely facing the camera.",
     "gaze": "She is focused on the activity she is doing rather than acknowledging the photographer.",
     "generated_at": "2026-12-11T07:27:15.252937+00:00"
+  },
+  {
+    "scene_id": "rainy_street",
+    "scene": "a European street after light rain",
+    "action": "walking with a closed umbrella and coffee",
+    "outfit": "a simple cream knit sweater, straight jeans and minimal silver jewelry",
+    "composition": "Use a casual candid composition with slightly imperfect framing, as if a friend took the photo spontaneously.",
+    "pose": "If the setting has a suitable wall, counter, or railing, she casually leans against it with relaxed shoulders.",
+    "gaze": "She briefly glances toward the camera with a relaxed, unposed expression.",
+    "generated_at": "2026-12-12T07:23:13.729190+00:00"
   }
 ]
