@@ -578,5 +578,15 @@
     "pose": "If the setting has a suitable wall, counter, or railing, she casually leans against it with relaxed shoulders.",
     "gaze": "She briefly glances toward the camera with a relaxed, unposed expression.",
     "generated_at": "2026-12-12T07:23:13.729190+00:00"
+  },
+  {
+    "scene_id": "cafe_window",
+    "scene": "a small cozy cafe near a large window",
+    "action": "sitting by the window with a coffee and casually looking outside",
+    "outfit": "a dark oversized knit sweater, straight jeans and minimal silver jewelry",
+    "composition": "Place Alicia off-center in the left third of the frame, with the real location visible around her.",
+    "pose": "She stands at a relaxed three-quarter angle, one shoulder slightly closer to the camera, without posing like a model.",
+    "gaze": "Her gaze is slightly downward, as if noticing something nearby.",
+    "generated_at": "2026-12-13T05:49:02.904214+00:00"
   }
 ]
