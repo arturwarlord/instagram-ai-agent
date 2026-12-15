@@ -598,5 +598,15 @@
     "pose": "Her posture is relaxed and asymmetrical, with a slight shift of weight and hands resting naturally.",
     "gaze": "She is looking off to the side, not directly into the lens.",
     "generated_at": "2026-12-14T05:26:22.743000+00:00"
+  },
+  {
+    "scene_id": "market",
+    "scene": "a local European street market",
+    "action": "choosing fruit from a small market stall",
+    "outfit": "a simple neutral cardigan, straight jeans and minimal silver jewelry",
+    "composition": "Photograph her from a slight side angle in a relaxed three-quarter view, not straight-on.",
+    "pose": "She is caught in a natural in-between moment, casually adjusting her sleeve or jacket.",
+    "gaze": "Her face is shown in a natural side or three-quarter view, not a straight-on portrait.",
+    "generated_at": "2026-12-15T11:49:43.650184+00:00"
   }
 ]
