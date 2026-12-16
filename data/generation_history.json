@@ -608,5 +608,15 @@
     "pose": "She is caught in a natural in-between moment, casually adjusting her sleeve or jacket.",
     "gaze": "Her face is shown in a natural side or three-quarter view, not a straight-on portrait.",
     "generated_at": "2026-12-15T11:49:43.650184+00:00"
+  },
+  {
+    "scene_id": "old_town",
+    "scene": "a charming old-town street in Europe",
+    "action": "walking past small shops and glancing to the side",
+    "outfit": "a simple cream knit sweater, straight jeans and minimal silver jewelry",
+    "composition": "Frame her from a little farther away, showing her natural posture and more of the surrounding environment.",
+    "pose": "Her body is turned slightly sideways, with her weight resting naturally on one leg.",
+    "gaze": "She is looking away from the camera toward something in the environment.",
+    "generated_at": "2026-12-16T07:17:00.328947+00:00"
   }
 ]
