@@ -618,5 +618,15 @@
     "pose": "Her body is turned slightly sideways, with her weight resting naturally on one leg.",
     "gaze": "She is looking away from the camera toward something in the environment.",
     "generated_at": "2026-12-16T07:17:00.328947+00:00"
+  },
+  {
+    "scene_id": "bridge",
+    "scene": "a pedestrian bridge over a city river",
+    "action": "pausing for a moment and looking toward the city",
+    "outfit": "a dark oversized knit sweater, straight jeans and minimal silver jewelry",
+    "composition": "Use a casual candid composition with slightly imperfect framing, as if a friend took the photo spontaneously.",
+    "pose": "When appropriate for the scene, she sits or stands at an angle rather than squarely facing the camera.",
+    "gaze": "She is focused on the activity she is doing rather than acknowledging the photographer.",
+    "generated_at": "2026-12-16T22:29:36.843191+00:00"
   }
 ]
