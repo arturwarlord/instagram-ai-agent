@@ -628,5 +628,15 @@
     "pose": "When appropriate for the scene, she sits or stands at an angle rather than squarely facing the camera.",
     "gaze": "She is focused on the activity she is doing rather than acknowledging the photographer.",
     "generated_at": "2026-12-16T22:29:36.843191+00:00"
+  },
+  {
+    "scene_id": "park_walk",
+    "scene": "a leafy European city park",
+    "action": "walking along a path while holding a takeaway drink",
+    "outfit": "a casual dark jacket over a plain top, relaxed jeans and minimal silver jewelry",
+    "composition": "Place Alicia off-center in the left third of the frame, with the real location visible around her.",
+    "pose": "If the setting has a suitable wall, counter, or railing, she casually leans against it with relaxed shoulders.",
+    "gaze": "Her gaze is slightly downward, as if noticing something nearby.",
+    "generated_at": "2026-12-17T19:30:42.209021+00:00"
   }
 ]
