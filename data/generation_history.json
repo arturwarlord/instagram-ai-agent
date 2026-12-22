@@ -678,5 +678,15 @@
     "pose": "She is caught in a natural in-between moment, casually adjusting her sleeve or jacket.",
     "gaze": "She is focused on the activity she is doing rather than acknowledging the photographer.",
     "generated_at": "2026-12-21T22:22:04.930553+00:00"
+  },
+  {
+    "scene_id": "seaside",
+    "scene": "a quiet European seaside promenade",
+    "action": "walking near the water with her hair moving naturally in the breeze",
+    "outfit": "a simple neutral cardigan, straight jeans and minimal silver jewelry",
+    "composition": "Frame her from a little farther away, showing her natural posture and more of the surrounding environment.",
+    "pose": "If the setting has a suitable wall, counter, or railing, she casually leans against it with relaxed shoulders.",
+    "gaze": "Her gaze is slightly downward, as if noticing something nearby.",
+    "generated_at": "2026-12-22T20:40:35.722029+00:00"
   }
 ]
