@@ -688,5 +688,15 @@
     "pose": "If the setting has a suitable wall, counter, or railing, she casually leans against it with relaxed shoulders.",
     "gaze": "Her gaze is slightly downward, as if noticing something nearby.",
     "generated_at": "2026-12-22T20:40:35.722029+00:00"
+  },
+  {
+    "scene_id": "museum",
+    "scene": "a bright contemporary art museum",
+    "action": "standing in front of an artwork and looking at it naturally",
+    "outfit": "a simple cream knit sweater, straight jeans and minimal silver jewelry",
+    "composition": "Place Alicia off-center in the left third of the frame, with the real location visible around her.",
+    "pose": "She stands at a relaxed three-quarter angle, one shoulder slightly closer to the camera, without posing like a model.",
+    "gaze": "She briefly glances toward the camera with a relaxed, unposed expression.",
+    "generated_at": "2026-12-23T20:26:37.677531+00:00"
   }
 ]
