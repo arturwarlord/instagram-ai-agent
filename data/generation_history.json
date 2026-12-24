@@ -698,5 +698,15 @@
     "pose": "She stands at a relaxed three-quarter angle, one shoulder slightly closer to the camera, without posing like a model.",
     "gaze": "She briefly glances toward the camera with a relaxed, unposed expression.",
     "generated_at": "2026-12-23T20:26:37.677531+00:00"
+  },
+  {
+    "scene_id": "hotel_lobby",
+    "scene": "a simple stylish hotel lobby",
+    "action": "sitting in an armchair and checking her phone",
+    "outfit": "a dark oversized knit sweater, straight jeans and minimal silver jewelry",
+    "composition": "Place Alicia off-center in the right third of the frame, leaving natural breathing room on the other side.",
+    "pose": "Her posture is relaxed and asymmetrical, with a slight shift of weight and hands resting naturally.",
+    "gaze": "She is looking off to the side, not directly into the lens.",
+    "generated_at": "2026-12-24T20:27:28.671618+00:00"
   }
 ]
