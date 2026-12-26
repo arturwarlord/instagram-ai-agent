@@ -718,5 +718,15 @@
     "pose": "Her body is turned slightly sideways, with her weight resting naturally on one leg.",
     "gaze": "Her face is shown in a natural side or three-quarter view, not a straight-on portrait.",
     "generated_at": "2026-12-25T20:24:01.365586+00:00"
+  },
+  {
+    "scene_id": "riverside",
+    "scene": "a riverside promenade in a European city",
+    "action": "standing near the water with her hands in her sweater pockets",
+    "outfit": "a simple neutral cardigan, straight jeans and minimal silver jewelry",
+    "composition": "Photograph her from a slight side angle in a relaxed three-quarter view, not straight-on.",
+    "pose": "She is caught in a natural in-between moment, casually adjusting her sleeve or jacket.",
+    "gaze": "She is looking away from the camera toward something in the environment.",
+    "generated_at": "2026-12-26T19:16:17.344283+00:00"
   }
 ]
